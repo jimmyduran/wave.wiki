@@ -1,6 +1,7 @@
 Para añadir piezas.
 Dale copy/paste a este código y has los cambios respectivos.
 
+```html
             <li class="double wow fadeInUp" data-wow-delay="0.10s">
                 <figure><img src="images/work2.jpg" alt="Image">
                  <a href="images/work2.jpg" data-rel="gallery" class="swipebox" title="NEW YORK LOTTO">
@@ -12,3 +13,4 @@ Dale copy/paste a este código y has los cambios respectivos.
                   </a>
                 </figure>
               </li>
+```
